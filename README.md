@@ -45,3 +45,7 @@ Claude Code が 2.1.275 より古い場合は、次の 2 行を順に実行し�
 ```
 調査結果の報告、まとまった説明、まとめ資料、README、commit、PR、手順書を書くときは `ja-reports-and-docs` skill に従う。
 ```
+
+## 参考にした資料
+
+文化庁の「公用文作成の考え方」などの公開されている指針を参考にしています。資料の一覧と、skill の項目との対応は [REFERENCES.md](REFERENCES.md) にあります。
